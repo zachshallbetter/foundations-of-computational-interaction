@@ -25,10 +25,6 @@ Do not strengthen empirical or disciplinary claims beyond what the records state
 - **Commits and PR titles** use normal engineering prose in the imperative mood. Keep a PR focused on one change.
 - **Pull requests** follow the template: what and why, how it was verified, and notes. Green CI is required to merge.
 
-## Agent guidance
-
-The agent guide in [`AGENTS.md`](AGENTS.md) points to the research doctrine and the operations guide. Both apply to people as well.
-
 ## Conduct, support and security
 
 See [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SUPPORT.md`](SUPPORT.md) and [`SECURITY.md`](SECURITY.md).
