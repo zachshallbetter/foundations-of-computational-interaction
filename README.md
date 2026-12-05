@@ -91,7 +91,7 @@ Authoritative policy: [`app/VERSIONING.md`](app/VERSIONING.md).
 
 > **On `CIS-EX-*` identifiers.** Example identifiers were deliberately not renamed when the program title settled. Their stability is the contract. Residual historical symbols in the C substrate are a separate in-flight rename, not an oversight.
 
-Repository release tag **`v0.5.3`** is the public packaging release for theory version **0.5.0** (see [`VERSION`](VERSION)). Theory remains 0.5.0; 0.5.3 fixes the generated corpus theory-version label and refreshes the versioned corpus and deposit metadata; theory remains 0.5.0.
+Repository release tag **`v0.5.3`** is the public packaging release for theory version **0.5.0** (see [`VERSION`](VERSION)). Theory remains 0.5.0; 0.5.3 fixes the generated corpus theory-version label and refreshes the versioned corpus and deposit metadata.
 
 ## Verification
 
@@ -139,7 +139,7 @@ Licensing remains provisional pending confirmation against publication and comme
 
 Foundations of Computational Interaction is a **research program**. A related runtime by the same author implements inspectable, field-mediated interaction on real hosts:
 
-- Shallbetter, Z. (2026). *Fundamental* (Version 0.10.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20989937
+- Shallbetter, Z. (2026). *Fundamental* [Computer software]. Zenodo (concept DOI, resolves to the latest release). https://doi.org/10.5281/zenodo.20989937
 
 Fundamental does not implement this research program, and this corpus is not a package dependency of Fundamental. The connection is scholarly and architectural: shared concern with inspectable interaction and independent layer versioning.
 
