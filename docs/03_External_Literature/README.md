@@ -18,5 +18,5 @@ The last file was named as if it were Hutchins's book. It was the five-page revi
 
 Do not add a third-party file to this directory without a recorded permission to redistribute it. File
 names and checksums of the removed copies remain in
-[`90_Project/Manifests/SHA256SUMS.txt`](../90_Project/Manifests/SHA256SUMS.txt), which records the tree
-as it was when they were included.
+[`90_Project/Manifests/SHA256SUMS.txt`](../90_Project/Manifests/SHA256SUMS.txt), whose entries for
+those seven files are kept as a record.
