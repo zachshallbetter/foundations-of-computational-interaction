@@ -6,7 +6,9 @@ A shared number never implies cross-layer conformance.
 
 ## Unreleased
 
-- **Repository packaging release 0.5.4.** The theory version stays 0.5.0. This is the first release without the seven third-party PDFs described in the next entry. The README citation now uses the concept DOI, which covers every deposited version.
+- **Repository packaging release 0.5.4.** The theory version stays 0.5.0. This is the first release without the seven third-party PDFs described below. The README citation now uses the concept DOI, which covers every deposited version.
+
+- **Four generated reference documents removed from two archived releases.** The Citation Map, Concept-Source Matrix, Reading Guide and References (PDF and Word) in `Computational-Interaction-Science-v1.0.0.zip` and `Computational_Interaction_Science_Reference_Artifacts.zip` contained fragments of a cited book's credits, index and bibliography, picked up by automatic reference extraction. Every other file in both archives is unchanged; `90_Project/Release_Notes_v1.0.md` §3 records the checksums.
 
 - **Third-party PDFs removed from `03_External_Literature/`.** Seven books and papers were tracked with no recorded permission to redistribute them. [`03_External_Literature/README.md`](03_External_Literature/README.md) now cites and links each one. The file named as Hutchins's *Cognition in the Wild* was a five-page review of it by S. F. Martínez, and is cited as such. The same seven files were removed from two archives under `90_Project/Previous_Releases/`; every other file in them is unchanged, and `90_Project/Release_Notes_v1.0.md` §3 records the old and new checksums. Copies remain in Git history and the v0.5.0 to v0.5.3 tags (issue #40).
 

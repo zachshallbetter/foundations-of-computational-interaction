@@ -15,4 +15,4 @@ The Knowledge System of Record is authoritative for definitions and contracts. R
 
 ## Lossless refactor
 
-No source release package was deleted. Every input package is kept under `90_Project/Previous_Releases`, byte-for-byte except for two from which third-party PDFs were removed (`90_Project/Release_Notes_v1.0.md` §3). Active files were reorganized into a simpler working tree. Consult `90_Project/Manifests/FILE_MANIFEST.csv` and `MIGRATION_MAP.md` for traceability.
+No source release package was deleted. Every input package is kept under `90_Project/Previous_Releases`, byte-for-byte except for three from which third-party material was removed (`90_Project/Release_Notes_v1.0.md` §3). Active files were reorganized into a simpler working tree. Consult `90_Project/Manifests/FILE_MANIFEST.csv` and `MIGRATION_MAP.md` for traceability.
