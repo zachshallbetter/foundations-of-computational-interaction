@@ -55,7 +55,7 @@ The knowledge system of record is authoritative for concepts. The C substrate is
 |---|---|
 | [`01_Knowledge_System_of_Record/`](docs/01_Knowledge_System_of_Record/) | Canonical definitions, glossary, relational ontology, contracts |
 | [`02_Research_Papers/`](docs/02_Research_Papers/) | Papers in logical dependency order |
-| [`03_External_Literature/`](docs/03_External_Literature/) | Supporting external literature (not project-licensed) |
+| [`03_External_Literature/`](docs/03_External_Literature/) | Citations and links for supporting external literature |
 | [`04_Reference/`](docs/04_Reference/) | Bibliography, schemas, templates, concept graphs, audit standard |
 | [`05_Publication/`](docs/05_Publication/) | Publication guidelines and consistency audits |
 | [`90_Project/`](docs/90_Project/) | Manifests, decisions, research practices, negative-results registry, prior releases |

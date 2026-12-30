@@ -6,6 +6,8 @@ A shared number never implies cross-layer conformance.
 
 ## Unreleased
 
+- **Third-party PDFs removed from `03_External_Literature/`.** Seven books and papers were tracked with no recorded permission to redistribute them. [`03_External_Literature/README.md`](03_External_Literature/README.md) now cites and links each one. The file named as Hutchins's *Cognition in the Wild* was a five-page review of it by S. F. Martínez, and is cited as such. The same seven files were removed from two archives under `90_Project/Previous_Releases/`; every other file in them is unchanged, and `90_Project/Release_Notes_v1.0.md` §3 records the old and new checksums. Copies remain in Git history and the v0.5.0 to v0.5.3 tags (issue #40).
+
 - **README and CONTRIBUTING corrections.** The Fundamental citation now names the concept DOI instead of a stale version number, a repeated clause about the theory version is removed, and the contributor guide no longer has a separate section for `AGENTS.md`.
 
 - **Regenerated `llms.txt` / `llms-full.txt`** to include the runnable-demo README section (they predated it). This is the exact drift issue #27 exists to gate — the committed machine-readable corpus fell behind a docs change with nothing to catch it. Until #27 lands, regenerate with `python3 scripts/gen-llms.py` after any docs change.
