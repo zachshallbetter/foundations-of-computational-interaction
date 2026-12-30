@@ -39,7 +39,7 @@ ROOT_DOCS = [
 ]
 
 EXCLUDE = {
-    "docs/03_External_Literature": "third-party literature — excluded from project licensing, retained under original terms",
+    "docs/03_External_Literature": "third-party literature — cited and linked, not distributed",
     "docs/04_Reference": "bibliographic records and citation metadata — mixed/third-party, not project-licensed",
     "docs/90_Project/Previous_Releases": "bundled historical releases — inherit-original, archived byte-for-byte",
     "_archive": "bundled historical releases — inherit-original",

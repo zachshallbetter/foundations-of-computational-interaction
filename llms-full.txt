@@ -381,7 +381,7 @@ README and this manifest disagree, this manifest wins.
 | `docs/**` prose (`*.md`) authored by the project | **CC BY 4.0** | Research corpus & documentation |
 | Project-owned figures (`docs/**/Figures/**` authored here) | **CC BY 4.0** | Owned diagrams only |
 | Bibliographic records / citation metadata (`docs/04_Reference/**`) | mixed / third-party | Metadata about third-party works; not project-licensed. Cite original sources |
-| Third-party external literature (`docs/03_External_Literature/**`) | **excluded** | Retained under original terms; not relicensed here |
+| Third-party external literature cited in `docs/03_External_Literature/` | **excluded** | Cited and linked only; the works are not distributed here |
 | Bundled historical releases (`_archive/**`, `docs/90_Project/Previous_Releases/**`) | inherit-original | Archived byte-for-byte; governed by the terms in effect at their release |
 | Generated artifacts (`*.pdf`, `*.docx` derived from `*.md`) | inherit-source | Same license as the Markdown source they render |
 
@@ -451,7 +451,7 @@ The knowledge system of record is authoritative for concepts. The C substrate is
 |---|---|
 | [`01_Knowledge_System_of_Record/`](docs/01_Knowledge_System_of_Record/) | Canonical definitions, glossary, relational ontology, contracts |
 | [`02_Research_Papers/`](docs/02_Research_Papers/) | Papers in logical dependency order |
-| [`03_External_Literature/`](docs/03_External_Literature/) | Supporting external literature (not project-licensed) |
+| [`03_External_Literature/`](docs/03_External_Literature/) | Citations and links for supporting external literature |
 | [`04_Reference/`](docs/04_Reference/) | Bibliography, schemas, templates, concept graphs, audit standard |
 | [`05_Publication/`](docs/05_Publication/) | Publication guidelines and consistency audits |
 | [`90_Project/`](docs/90_Project/) | Manifests, decisions, research practices, negative-results registry, prior releases |
@@ -26214,6 +26214,8 @@ A shared number never implies cross-layer conformance.
 
 ## Unreleased
 
+- **Third-party PDFs removed from `03_External_Literature/`.** Seven books and papers were tracked with no recorded permission to redistribute them. [`03_External_Literature/README.md`](03_External_Literature/README.md) now cites and links each one. The file named as Hutchins's *Cognition in the Wild* was a five-page review of it by S. F. Martínez, and is cited as such. Copies remain in Git history, the v0.5.0 to v0.5.3 tags and two archives under `90_Project/Previous_Releases/` (issue #40).
+
 - **README and CONTRIBUTING corrections.** The Fundamental citation now names the concept DOI instead of a stale version number, a repeated clause about the theory version is removed, and the contributor guide no longer has a separate section for `AGENTS.md`.
 
 - **Regenerated `llms.txt` / `llms-full.txt`** to include the runnable-demo README section (they predated it). This is the exact drift issue #27 exists to gate — the committed machine-readable corpus fell behind a docs change with nothing to catch it. Until #27 lands, regenerate with `python3 scripts/gen-llms.py` after any docs change.
@@ -26288,13 +26290,13 @@ Initial clean corpus release.
 
 Version **0.5.0**
 
-This repository contains the Foundations of Computational Interaction research corpus, its knowledge system of record, supporting research infrastructure, and external literature.
+This repository contains the Foundations of Computational Interaction research corpus, its knowledge system of record, supporting research infrastructure, and citations to external literature.
 
 ## Structure
 
 - `01_Knowledge_System_of_Record/` — ontology, glossary, encyclopedia, framework, contracts, graphs, and reviews.
 - `02_Research_Papers/` — research papers in dependency order.
-- `03_External_Literature/` — external books, papers, and reports only.
+- `03_External_Literature/` — citations and links for external books, papers, and reports.
 - `04_Reference/` — bibliography, citation maps, reading guides, dataset schemas, templates, and the audit standard.
 - `05_Publication/` — publication guidelines and consistency audits.
 - `90_Project/` — repository metadata, release history, audits, decisions, manifests, and research practices.
@@ -26325,7 +26327,7 @@ This repository has one working structure and one archive.
 
 1. `01_Knowledge_System_of_Record` — canonical concepts, definitions, specifications, registry, indexes, and graphs.
 2. `02_Research_Papers` — scholarly arguments and provenance.
-3. `03_External_Literature` — supporting literature retained with the corpus.
+3. `03_External_Literature` — citations and links for supporting literature.
 4. `04_Reference` — bibliography, citation maps, handbooks, templates, schemas, and figures.
 5. `05_Publication` — style guidance, editorial reports, publication reports, and bibliography audits.
 6. `90_Project` — decisions, audits, Version 2 planning, manifests, and unchanged historical releases.

@@ -4,7 +4,7 @@ This repository has one working structure and one archive.
 
 1. `01_Knowledge_System_of_Record` — canonical concepts, definitions, specifications, registry, indexes, and graphs.
 2. `02_Research_Papers` — scholarly arguments and provenance.
-3. `03_External_Literature` — supporting literature retained with the corpus.
+3. `03_External_Literature` — citations and links for supporting literature.
 4. `04_Reference` — bibliography, citation maps, handbooks, templates, schemas, and figures.
 5. `05_Publication` — style guidance, editorial reports, publication reports, and bibliography audits.
 6. `90_Project` — decisions, audits, Version 2 planning, manifests, and unchanged historical releases.
