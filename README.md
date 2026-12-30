@@ -1,7 +1,7 @@
 # Foundations of Computational Interaction
 
 **Identifier:** `fci`  
-**Version:** Theory `0.5.0` (repository packaging release `0.5.3`)  
+**Version:** Theory `0.5.0` (repository packaging release `0.5.4`)  
 **Status:** Research Program; contract schemas are draft normative candidates and empirical validity remains unestablished  
 **Question:** How can human–computer interaction be formally described, measured, modeled, and predicted?  
 **Scope:** A versioned conceptual corpus and deterministic C11 reference substrate for a bounded subset of its ontology.
@@ -91,7 +91,7 @@ Authoritative policy: [`app/VERSIONING.md`](app/VERSIONING.md).
 
 > **On `CIS-EX-*` identifiers.** Example identifiers were deliberately not renamed when the program title settled. Their stability is the contract. Residual historical symbols in the C substrate are a separate in-flight rename, not an oversight.
 
-Repository release tag **`v0.5.3`** is the public packaging release for theory version **0.5.0** (see [`VERSION`](VERSION)). Theory remains 0.5.0; 0.5.3 fixes the generated corpus theory-version label and refreshes the versioned corpus and deposit metadata.
+Repository release tag **`v0.5.4`** is the public packaging release for theory version **0.5.0** (see [`VERSION`](VERSION)). Theory remains 0.5.0; 0.5.4 removes seven third-party PDFs that had no recorded permission to redistribute, cites and links the works instead, and refreshes the versioned corpus and deposit metadata.
 
 ## Verification
 
@@ -149,14 +149,14 @@ Fundamental does not implement this research program, and this corpus is not a p
 If you use this work, please cite it.
 
 ```bibtex
-@dataset{shallbetter_foundations_computational_interaction_0_5_3,
+@dataset{shallbetter_foundations_computational_interaction_0_5_4,
   author       = {Shallbetter, Zachary},
   title        = {Foundations of Computational Interaction},
   year         = {2026},
-  version      = {0.5.3},
+  version      = {0.5.4},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.23798208},
-  url          = {https://doi.org/10.5281/zenodo.23798208},
+  doi          = {10.5281/zenodo.23290487},
+  url          = {https://doi.org/10.5281/zenodo.23290487},
   orcid        = {0009-0009-9450-3429}
 }
 ```
@@ -164,8 +164,7 @@ If you use this work, please cite it.
 Machine-readable citation metadata: [`CITATION.cff`](CITATION.cff).  
 Archival deposit metadata: [`.zenodo.json`](.zenodo.json).
 
-> **DOI (v0.5.3):** [10.5281/zenodo.23798208](https://doi.org/10.5281/zenodo.23798208)  
-> **Concept DOI (all versions):** [10.5281/zenodo.23290487](https://doi.org/10.5281/zenodo.23290487)
+> **DOI (all versions, resolves to the latest):** [10.5281/zenodo.23290487](https://doi.org/10.5281/zenodo.23290487)
 
 ## Author
 

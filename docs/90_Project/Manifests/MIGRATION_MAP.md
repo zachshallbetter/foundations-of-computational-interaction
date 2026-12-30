@@ -12,4 +12,4 @@
 | Editorial guides and reports | `05_Publication` | Publication support |
 | Canonical/editorial source data and audits | `90_Project/Audits` | Development evidence |
 | Version 2 validation program | `90_Project/Version_2` | Non-normative future work |
-| All prior ZIP packages | `90_Project/Previous_Releases` | Preserved; third-party PDFs later removed from two (see `Release_Notes_v1.0.md` §3) |
+| All prior ZIP packages | `90_Project/Previous_Releases` | Preserved; third-party material later removed from three (see `Release_Notes_v1.0.md` §3) |
