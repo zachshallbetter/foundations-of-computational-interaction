@@ -1,5 +1,5 @@
 # Foundations of Computational Interaction — full corpus
-Version: v0.5.3 | Total Included Documents: 90
+Version: v0.5.4 | Total Included Documents: 90
 
 Generated from the project-licensed corpus only. Third-party literature, bibliographic
 metadata and archived releases are deliberately absent — see LICENSES.md.
@@ -397,7 +397,7 @@ README and this manifest disagree, this manifest wins.
 # Foundations of Computational Interaction
 
 **Identifier:** `fci`  
-**Version:** Theory `0.5.0` (repository packaging release `0.5.3`)  
+**Version:** Theory `0.5.0` (repository packaging release `0.5.4`)  
 **Status:** Research Program; contract schemas are draft normative candidates and empirical validity remains unestablished  
 **Question:** How can human–computer interaction be formally described, measured, modeled, and predicted?  
 **Scope:** A versioned conceptual corpus and deterministic C11 reference substrate for a bounded subset of its ontology.
@@ -487,7 +487,7 @@ Authoritative policy: [`app/VERSIONING.md`](app/VERSIONING.md).
 
 > **On `CIS-EX-*` identifiers.** Example identifiers were deliberately not renamed when the program title settled. Their stability is the contract. Residual historical symbols in the C substrate are a separate in-flight rename, not an oversight.
 
-Repository release tag **`v0.5.3`** is the public packaging release for theory version **0.5.0** (see [`VERSION`](VERSION)). Theory remains 0.5.0; 0.5.3 fixes the generated corpus theory-version label and refreshes the versioned corpus and deposit metadata.
+Repository release tag **`v0.5.4`** is the public packaging release for theory version **0.5.0** (see [`VERSION`](VERSION)). Theory remains 0.5.0; 0.5.4 removes seven third-party PDFs that had no recorded permission to redistribute, cites and links the works instead, and refreshes the versioned corpus and deposit metadata.
 
 ## Verification
 
@@ -545,14 +545,14 @@ Fundamental does not implement this research program, and this corpus is not a p
 If you use this work, please cite it.
 
 ```bibtex
-@dataset{shallbetter_foundations_computational_interaction_0_5_3,
+@dataset{shallbetter_foundations_computational_interaction_0_5_4,
   author       = {Shallbetter, Zachary},
   title        = {Foundations of Computational Interaction},
   year         = {2026},
-  version      = {0.5.3},
+  version      = {0.5.4},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.23798208},
-  url          = {https://doi.org/10.5281/zenodo.23798208},
+  doi          = {10.5281/zenodo.23290487},
+  url          = {https://doi.org/10.5281/zenodo.23290487},
   orcid        = {0009-0009-9450-3429}
 }
 ```
@@ -560,8 +560,7 @@ If you use this work, please cite it.
 Machine-readable citation metadata: [`CITATION.cff`](CITATION.cff).  
 Archival deposit metadata: [`.zenodo.json`](.zenodo.json).
 
-> **DOI (v0.5.3):** [10.5281/zenodo.23798208](https://doi.org/10.5281/zenodo.23798208)  
-> **Concept DOI (all versions):** [10.5281/zenodo.23290487](https://doi.org/10.5281/zenodo.23290487)
+> **DOI (all versions, resolves to the latest):** [10.5281/zenodo.23290487](https://doi.org/10.5281/zenodo.23290487)
 
 ## Author
 
@@ -26215,6 +26214,8 @@ Corpus / theory layer. The C reference substrate versions **independently** — 
 A shared number never implies cross-layer conformance.
 
 ## Unreleased
+
+- **Repository packaging release 0.5.4.** The theory version stays 0.5.0. This is the first release without the seven third-party PDFs described in the next entry. The README citation now uses the concept DOI, which covers every deposited version.
 
 - **Third-party PDFs removed from `03_External_Literature/`.** Seven books and papers were tracked with no recorded permission to redistribute them. [`03_External_Literature/README.md`](03_External_Literature/README.md) now cites and links each one. The file named as Hutchins's *Cognition in the Wild* was a five-page review of it by S. F. Martínez, and is cited as such. The same seven files were removed from two archives under `90_Project/Previous_Releases/`; every other file in them is unchanged, and `90_Project/Release_Notes_v1.0.md` §3 records the old and new checksums. Copies remain in Git history and the v0.5.0 to v0.5.3 tags (issue #40).
 
